@@ -1,4 +1,5 @@
-### This are the official functions associated with the bitchat official app.
+# This are the official functions associated with the bitchat official app.
+
 *     Decentralized Mesh Network: Automatic peer discovery and multi-hop message relay over Bluetooth LE.
 *     End-to-End Encryption: X25519 key exchange + AES-256-GCM for private messages.
 *     Channel-Based Chats: Topic-based group messaging with optional password protection.
